@@ -1,11 +1,8 @@
 Welcome to the DeveloperCurriculum wiki!
 
+# Planned Topics
+
 - .Net Framework vs .Net Core vs .Net Standard
-- .Net Core
-  - Hosting
-  - Configuration
-  - Dependency Injection
-  - ILogger and Logging Frameworks
 - General .Net
   - Classes 
     - Properties
@@ -19,9 +16,19 @@ Welcome to the DeveloperCurriculum wiki!
   - Dapper
   - Constructors
   - Unit Testing (Automated)
+- Microsoft.Extensions
+  - Hosting
+  - Configuration
+  - Dependency Injection
+  - ILogger and Logging Frameworks
 - Visual Studio
   - Templates
   - Extensions
   - Tips and Tricks
 - Powershell
+- Markdown
 - Azure DevOps / GitHub
+  - Wiki
+  - Repositories
+  - Pipelines
+  - Artifacts

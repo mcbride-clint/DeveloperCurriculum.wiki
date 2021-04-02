@@ -1,5 +1,27 @@
 Welcome to the DeveloperCurriculum wiki!
 
-[[images/wiki-images-edit-page[5].png]]
-
-[[Second-Page]]
+- .Net Framework vs .Net Core vs .Net Standard
+- .Net Core
+  - Hosting
+  - Configuration
+  - Dependency Injection
+  - ILogger and Logging Frameworks
+- General .Net
+  - Classes 
+    - Properties
+    - Static
+    - Abstract
+    - Object Scopes
+  - Generics
+  - Interfaces
+  - Collections
+  - Extension Methods
+  - Dapper
+  - Constructors
+  - Unit Testing (Automated)
+- Visual Studio
+  - Templates
+  - Extensions
+  - Tips and Tricks
+- Powershell
+- Azure DevOps / GitHub

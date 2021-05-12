@@ -5,7 +5,6 @@ Welcome to the DeveloperCurriculum wiki!
 - [.Net Framework vs .Net Core vs .Net Standard](.Net-Framework-vs-.Net-Core-vs-.Net-Standard)
 - General .Net
   - [Classes](Classes)
-  - [Structs](Structs)
   - [Access Modifiers](Access-Modifiers)
   - [Generics](Generics)
   - [Interfaces](Interfaces)

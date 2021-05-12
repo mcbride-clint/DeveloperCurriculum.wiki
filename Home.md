@@ -5,17 +5,13 @@ Welcome to the DeveloperCurriculum wiki!
 - [.Net Framework vs .Net Core vs .Net Standard](.Net-Framework-vs-.Net-Core-vs-.Net-Standard)
 - General .Net
   - [Classes](Classes)
-    - [Properties](Properties)
-    - [Static](Static)
-    - [Abstract](Abstract)
-    - [Object Scopes](Object-Scopes)
+  - [Structs](Structs)
   - [Generics](Generics)
   - [Interfaces](Interfaces)
   - [Extension Methods](Extensions)
   - [Collections](Collections)
     - [LINQ](LINQ)
   - [Dapper](Dapper)
-  - [Constructors](Constructors)
   - [Unit Testing](Unit-Testing)
   - [Automated Unit Testing](Automated-Unit-Testing)
 - Microsoft.Extensions

@@ -6,6 +6,7 @@ Welcome to the DeveloperCurriculum wiki!
 - General .Net
   - [Classes](Classes)
   - [Structs](Structs)
+  - [Access Modifiers](Access-Modifiers)
   - [Generics](Generics)
   - [Interfaces](Interfaces)
   - [Extension Methods](Extensions)

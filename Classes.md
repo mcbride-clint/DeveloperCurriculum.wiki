@@ -5,7 +5,7 @@ Everything inherits from the `Object` base Type.
 A Class is a definition of a type and it's behaviors.
 Classes are always passed by reference between functions and an instance of the class is `null` until it is initialized.
 
-* Note: Structs are another type of Object that are passed by value.
+* Note: [Structs](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/structs) are another type of Object that are passed by value.
 
 A class is meant to encapsulate a single idea/concept such as a business process or business object.
 It will encapsulate fields, properties, and methods that will accomplish that concept.

@@ -25,6 +25,64 @@ user = new User(); // initializes user with a new instance of User
 
 # Constructor
 
+A classes constructor allows for you to specify logic that will occur upon the object's initialization as well as allow for dependencies or required initial data to be passed in.
+Once parameters are created for a constructor then a parameterless initialization is no longer valid.
+
+### Required Data Example
+
+```CSharp
+
+public class User { 
+  public User(string firstName, string lastName){  }
+} 
+
+...
+
+// initializes userInstance with a new instance of User with first name of "John" and a last name of "Smith"
+User userInstance = new User("John", "Smith"); 
+
+// this is a compilation error
+User otherUser = new User();
+
+```
+
+### Dependency Example
+
+In the case of a behavioral/business process object then it can be extremely useful to pass in the dependencies for a class to further isolate it's concerns.
+This helps for testing and flexibility of code.
+
+For a rough example, pretend that the user class has a method that uses the current date to determine which set of business rules to follow.
+If the `System.DateTime.Now` class is used to get the current date then the code would likely work correctly in production but testing the different code paths would be difficult. 
+The code path that executes on the weekend would never be able to be tested on a weekday.
+
+If the class allowed for another object to be passed in then the code be tested being given many different values.
+Two options that could be passed in could be a `DateTime` object that just contains the current date or an Interface that was in charge of providing a `DateTime` when needed, such as `ICurrentDateTimeProvider`. (This is a poor example of needing this as it probably shouldn't be the User class's responsibility to accomplish this)
+
+More information on this can be found in [Interfaces](../Interfaces) and [Dependency Injection](../Dependency-Injection).
+
+```CSharp
+
+public class User { 
+  private DateTime _currentDate;
+
+  public User(DateTime currentDate){ 
+    // Save currentDate in a field for later use
+    _currentDate = currentDate;
+ }
+
+  public User(ICurrentDateTimeProvider currentDateProvider){ 
+    // Save current date from the provider in a field for later use
+    _currentDate = currentDateProvider.CurrentDate;
+ }
+} 
+
+// A ICurrentDateTimeProvider, in this case, can be implemented by any class that has a read only property of CurrentDate
+public Interface ICurrentDateTimeProvider {
+  DateTime CurrentDate { get; }
+}
+
+```
+
 ## See Also
 * .Net Common Type System - https://docs.microsoft.com/en-us/dotnet/standard/base-types/common-type-system
 * Classes C# Programming Guide - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/classes

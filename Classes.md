@@ -83,6 +83,27 @@ public Interface ICurrentDateTimeProvider {
 
 ```
 
+# Fields and Properties
+
+Classes are able to contain data in either fields or properties. 
+
+## Fields 
+
+Fields are variables that are designed to be specific to the class that they are declared in. 
+Usually scoped to be `private`, they contain variables that are shared throughout the class.
+They are useful for storing values passed in via a constructor to be held until needed by another method.
+
+Usually named starting with an underscore (`private DateTime _currentDate;`)
+
+## Properties
+
+Properties 
+
+```cSharp
+public
+```
+
 ## See Also
 * .Net Common Type System - https://docs.microsoft.com/en-us/dotnet/standard/base-types/common-type-system
 * Classes C# Programming Guide - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/classes
+* Pluralsight - C# Fundamentals: Working with Classes and Objects - https://app.pluralsight.com/course-player?clipId=1acccfd3-3a64-4719-9bbb-8dc3a43b1c64

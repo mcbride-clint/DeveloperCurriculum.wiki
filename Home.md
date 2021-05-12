@@ -4,31 +4,32 @@ Welcome to the DeveloperCurriculum wiki!
 
 - .Net Framework vs .Net Core vs .Net Standard
 - General .Net
-  - Classes 
-    - Properties
-    - Static
-    - Abstract
-    - Object Scopes
-  - Generics
-  - Interfaces
-  - Collections
-  - Extension Methods
-  - Dapper
-  - Constructors
-  - Unit Testing (Automated)
+  - [Classes](Classes)
+    - [Properties](Properties)
+    - [Static](Static)
+    - [Abstract](Abstract)
+    - [Object Scopes](Object Scopes)
+  - [Generics](Generics)
+  - [Interfaces](Interfaces)
+  - [Collections](Collections)
+  - [Extension Methods](Extensions)
+  - [Dapper](Dapper)
+  - [Constructors](Constructors)
+  - [Unit Testing](Unit Testing)
+  - [Automated Unit Testing](Automated Unit Testing)
 - Microsoft.Extensions
-  - Hosting
-  - Configuration
-  - Dependency Injection
-  - ILogger and Logging Frameworks
+  - [Hosting](Hosting)
+  - [Configuration](Configuration)
+  - [Dependency Injection](Dependency Injection)
+  - [ILogger and Logging Frameworks](Logger)
 - Visual Studio
-  - Templates
-  - Extensions
-  - Tips and Tricks
-- Powershell
-- Markdown
+  - [Templates](Templates)
+  - [Extensions](Extensions)
+  - [Tips and Tricks](Tips)
+- [Powershell](Powershell)
+- [Markdown](Markdown)
 - Azure DevOps / GitHub
-  - Wiki
-  - Repositories
-  - Pipelines
-  - Artifacts
+  - [Wiki](Wiki)
+  - [Repositories](Repositories)
+  - [Pipelines](Pipelines)
+  - [Artifacts](Artifacts)

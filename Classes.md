@@ -85,7 +85,9 @@ public Interface ICurrentDateTimeProvider {
 
 # Fields and Properties
 
-Classes are able to contain data in either fields or properties. 
+Classes are able to contain data in either fields or properties.
+
+* Additional Details - https://docs.microsoft.com/en-us/dotnet/csharp/properties
 
 ## Fields 
 
@@ -93,14 +95,54 @@ Fields are variables that are designed to be specific to the class that they are
 Usually scoped to be `private`, they contain variables that are shared throughout the class.
 They are useful for storing values passed in via a constructor to be held until needed by another method.
 
-Usually named starting with an underscore (`private DateTime _currentDate;`)
+Usually named starting with an underscore `private DateTime _currentDate;`
 
 ## Properties
 
-Properties 
+Properties, similar to fields, are used to retain data within the scope of the class but have a few additional features.
+
+* Can be inherited by child classes through [Inheritance](Inheritance).
+* Can be enforced by [Interfaces](Interfaces).
+* Can have additional getter and setter logic.
+
+Behind the scenes, properties use a generated backing field to hold the value.
+
+Usually named starting with an Uppercase Letter `public DateTime CurrentDate { get; set; }`
+
+### Getter and Setter
+
+The declaration of properties has changed through versions of .Net.
+Initially, the developer had to fully specify the full getter, setter, and backing field logic.
+Auto-Properties were created to create cleaner code when handling basic Properties.
+Expression Bodied was created to further simplify readonly getter only Properties.
+This syntax is essentially a function that will be called whenever the property is accessed.
 
 ```cSharp
-public
+
+// Traditional Property with backing field
+private DateTime _storedDate ;
+public DateTime StoredDate {
+  get {
+    return _storedDate ;
+  }
+  set {
+    _storedDate = value;
+  }
+}
+
+// Auto-Property
+public DateTime StoredDate { get; set; }
+
+// Getter Only Expression Bodied Property
+public DateTime CurrentDate => DateTime.Now;
+
+// Expression Bodied Property with backing field
+private DateTime _storedDate ;
+public DateTime StoredDate {
+  get => _storedDate;
+  set => _storedDate = value;
+}
+
 ```
 
 ## See Also

@@ -2,7 +2,7 @@ Welcome to the DeveloperCurriculum wiki!
 
 # Planned Topics
 
-- .Net Framework vs .Net Core vs .Net Standard
+- [.Net Framework vs .Net Core vs .Net Standard](.Net-Framework-vs-.Net-Core-vs-.Net-Standard)
 - General .Net
   - [Classes](Classes)
     - [Properties](Properties)

@@ -22,7 +22,6 @@ List<User> users = new List<User>();
 ```
 
 Generics can be used on functions and class definitions as well. 
-They can be very useful in controlling 
 
 ```cSharp
 
@@ -93,3 +92,4 @@ public class PersonProcessor<T> where T : IPerson
 ## See Also
 * Microsoft Docs - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/
 * Pluralsight - C# Generics (Scott Allen) - https://app.pluralsight.com/library/courses/csharp-generics/table-of-contents
+* [Dapper](Dapper)

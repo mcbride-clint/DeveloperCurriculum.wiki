@@ -95,6 +95,45 @@ public class TestingNotificationService : INotificationService { ... }
 
 ```
 
+### Boundaries of Architectural Layers
+
+Consider that your code has a Application Layer and a Data Access Layer. 
+If you do not use interfaces then the two layers would be coupled directly to the other.
+Because they are coupled, the layers would not be able to be tested in isolation from the other.
+
+So you could structure your business logic class, in this case `UserService`, so that it uses an interface for a `IUserRepository`.
+This makes the code say that it requires a class that can get User data but does not concern its self with how or where that data comes from.
+
+```csharp
+
+public interface IUserRepository {
+  IEnumerable<User> GetAll();
+}
+
+public class UserService {
+  private IUserRepository _userRepo;
+
+  public UserService(IUserRepository userRepo) {
+    _userRepo = userRepo;
+  }
+
+  public IEnumerable<User> GetAll() {
+    return _userRepo.GetAll();
+  }
+}
+
+```
+
+The `IUserRepository` interface allows for there to be multiple implementations that can provide User data using different methods, each of these will be compatible with the `UserService` business logic
+
+```csharp
+
+public class SqlUserRepository : IUserRepository { ... }
+public class OracleUserRepository : IUserRepository { ... }
+public class InMemoryUserRepository : IUserRepository { ... }
+
+```
+
 ## See Also
 
 * Microsoft Docs - Interfaces - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/

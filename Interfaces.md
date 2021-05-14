@@ -53,7 +53,12 @@ public class ConsoleNotificationService : INotificationService {
   }
 }
 
-// The new Error Checker class can then receive a INotificationService instance to allow for flexibility in the future.
+```
+
+The new Error Checker class can then receive a INotificationService instance to allow for flexibility in the future.
+
+```cSharp
+
 public class ErrorChecker {
   private INotificationService _notificationService;
 
@@ -68,21 +73,25 @@ public class ErrorChecker {
   }
 }
 
-// In the future, other implementations of INotificationService can be created and as long as the interface does not change then the concerns of Error Checker will continue to work without modification.
+```
+
+In the future, other implementations of INotificationService can be created and as long as the interface does not change then the concerns of Error Checker will continue to work without modification.
+
+```csharp
 
 // Email Notification Service
-public class EmailNotificationService : INotificationService
+public class EmailNotificationService : INotificationService { ... }
 
 // SMS Notification Service
-public class SmsNotificationService : INotificationService
+public class SmsNotificationService : INotificationService { ... }
 
 // File Notification Services
-public class FileNotificationService : INotificationService
+public class FileNotificationService : INotificationService { ... }
 
 // Testing Notification Service
 // This could be used in Automated testing and could save messages into an in memory collection that can be read later
 // The initial System.Console version could not be properly tested in Unit Tests
-public class TestingNotificationService : INotificationService
+public class TestingNotificationService : INotificationService { ... }
 
 ```
 

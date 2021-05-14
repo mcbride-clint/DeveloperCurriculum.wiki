@@ -1,3 +1,3 @@
 Placeholder
 
-[Lifecycle](Blazor/Lifecycle)
+[Lifecycle](Blazor-Lifecycle)

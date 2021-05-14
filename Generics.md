@@ -49,7 +49,7 @@ By default when creating Generic code, the compiler will enforce the lowest comm
 .Net allows you to place a constraint on the allowable Types.
 This can allow you to have greater functionality within the Generic code that you write.
 
-The most functionality can be gained by constraining to a parent class or an [Interface](Interface).
+The most functionality can be gained by constraining to a parent class or an [Interfaces](Interfaces).
 
 ```cSharp
 

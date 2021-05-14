@@ -1,5 +1,5 @@
 Generics are a very useful tool in creating dynamic and reusable code.
-It allows a `Type` of a class or function to be passed in like a parameter.
+It allows a Type of a class or function to be passed in like a parameter.
 The Generic Type parameter is passed in between angle brackets `<T>`
 
 One of the most famous examples is `List<T>`. See [Collections](Collections).

@@ -12,6 +12,7 @@ Welcome to the DeveloperCurriculum wiki!
 - [Extension Methods](Extensions)
 - [Collections](Collections)
   - [LINQ](LINQ)
+- [Lambda Syntax](Lambda-Syntax)
 - [Unit Testing](Unit-Testing)
 - [Automated Unit Testing](Automated-Unit-Testing)
 

@@ -24,7 +24,7 @@ IEnumerable<int> scoreQuery =
 
 Method syntax is a Fluent design pattern, where commands can be chained together as the majority of Linq related extension method return an `IEnumerable`.
 These methods use [Lambda Syntax](Lambda-Syntax) to create expression trees that will be executed once iterated over. See [IEnumerable Note](#important-ienumerable-note).
-It has all the normal select, from, where, join, group, etc. expressions. 
+It has all the normal select, where, join, group, etc. methods. 
 
 ### Where
 

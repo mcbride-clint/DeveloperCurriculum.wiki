@@ -60,7 +60,7 @@ When an extension is added to an Interface then every class that implements that
 A Microsoft example of this is [LINQ](Linq).
 It is a collection of `IEnumerable<T>` Extension methods that add a large amount of functionality to any implemented type, such as List<T>.
 
-### See Also
+## See Also
 
 * Microsoft Docs - Extension Methods - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods
 * Pluralsight Course - C# Extension Methods - https://app.pluralsight.com/library/courses/c-sharp-extension-methods/table-of-contents

@@ -18,6 +18,8 @@ Welcome to the DeveloperCurriculum wiki!
 
 ## Microsoft.Extensions
 
+Collection of Libraries that Microsoft released to add cross functionality between .Net Framework and .Net Core that expands on features of .Net Framework that were lacking and usually left up to 3rd party developers.
+
 - [Hosting](Hosting)
 - [Configuration](Configuration)
 - [Dependency Injection](Dependency-Injection)

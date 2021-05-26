@@ -14,6 +14,7 @@ Welcome to the DeveloperCurriculum wiki!
   - [LINQ](LINQ)
 - [Lambda Syntax](Lambda-Syntax)
 - [Unit Testing](Unit-Testing)
+- [NuGet](NuGet)
 
 ## Microsoft.Extensions
 
@@ -27,7 +28,7 @@ Welcome to the DeveloperCurriculum wiki!
 - [Dapper](Dapper) - DataBase Querying
 - [log4Net](log4Net) - Logging
 - [Serilog](Serilog) - Logging
-- [Moq](Moq)
+- [Moq](Moq) - Unit Testing Dependency Mocking
 - [Swagger](Swagger) - API Documentation
 
 # Visual Studio

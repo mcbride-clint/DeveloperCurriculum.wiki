@@ -14,7 +14,6 @@ Welcome to the DeveloperCurriculum wiki!
   - [LINQ](LINQ)
 - [Lambda Syntax](Lambda-Syntax)
 - [Unit Testing](Unit-Testing)
-- [Automated Unit Testing](Automated-Unit-Testing)
 
 ## Microsoft.Extensions
 

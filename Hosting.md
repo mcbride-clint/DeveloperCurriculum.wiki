@@ -59,6 +59,12 @@ A host is an object that encapsulates an app's resources, such as:
 * Adds Forwarded Headers middleware if ASPNETCORE_FORWARDEDHEADERS_ENABLED equals true.
 * Enables IIS integration. For the IIS default options, see Host ASP.NET Core on Windows with IIS.
 
+## .Net Framework
+
+Seeing the usefulness of `Host` encapsulation, Microsoft created the `Microsoft.Extensions.Hosting` and other Extensions as .Net Standard compliant so .Net Framework and .Net Core+ can utilize them effectively.
+Hosting, in particular, can be used effectively in Console Apps in the same style as above to gain the full benefits.
+Usage in other project types, such as Web Forms or MVC, is quite limited as they have their own project startup procedures and encapsulation procedures.
+
 ## See Also
 
 * Microsoft Docs - .Net Generic Host - https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-5.0

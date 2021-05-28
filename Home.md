@@ -14,7 +14,7 @@ Welcome to the DeveloperCurriculum wiki!
   - [LINQ](LINQ)
 - [Lambda Syntax](Lambda-Syntax)
 - [Unit Testing](Unit-Testing) TODO
-- [NuGet](NuGet)
+- [NuGet](NuGet) TODO pictures
 
 ## Microsoft.Extensions
 

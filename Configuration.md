@@ -41,6 +41,12 @@ Example File:
 
 ## Accessing Configuration Data
 
+Once a `ConfigurationBuilder` object is built, it will produce a `Configuration`. 
+This will need to be either retained or injected into other classes through Dependency Injection.
+
+Creating configuration through a `HostBuilder`, the configuration object will be added to your services collection as a `ICollection` object.
+The configuration entries, are then accessed as an array of key value pairs.
+
 ```csharp
 
 public class TestModel : PageModel
@@ -68,10 +74,81 @@ public class TestModel : PageModel
     }
 }
 
+Values can also be retrieved via a `.GetValue<T>(key)` method.
+This method will get the value that matches the key and converts it to the given `T` type.
+
 ```
 
 # Options
 
+Complex configuration objects can also be mapped to a class and it's properties.
+
+```csharp
+
+// appsettings.json
+ "Position": {
+    "Title": "Editor",
+    "Name": "Joe Smith"
+  }
+
+// Options 
+public class PositionOptions
+{
+    public const string Position = "Position";
+
+    public string Title { get; set; }
+    public string Name { get; set; }
+}
+
+// Binding a configuration object to an Options Object
+public class Test21Model : PageModel
+{
+    private readonly IConfiguration Configuration;
+    public PositionOptions positionOptions { get; private set; }
+
+    public Test21Model(IConfiguration configuration)
+    {
+        Configuration = configuration;
+    }
+
+    public ContentResult OnGet()
+    {            
+        positionOptions = Configuration.GetSection(PositionOptions.Position)
+                                                     .Get<PositionOptions>();
+
+        return Content($"Title: {positionOptions.Title} \n" +
+                       $"Name: {positionOptions.Name}");
+    }
+}
+
+```
+
+You can also bind an Options object at startup and inject it when needed.
+
+```csharp
+
+public void ConfigureServices(IServiceCollection services)
+{
+    services.Configure<PositionOptions>(Configuration.GetSection(
+                                        PositionOptions.Position));
+    services.AddRazorPages();
+}
+
+public class Test2Model : PageModel
+{
+    private readonly PositionOptions _options;
+
+    public Test2Model(IOptions<PositionOptions> options)
+    {
+        _options = options.Value;
+    }
+
+    public ContentResult OnGet()
+    {
+        return Content($"Title: {_options.Title} \n" +
+                       $"Name: {_options.Name}");
+    }
+}
 
 ```
 

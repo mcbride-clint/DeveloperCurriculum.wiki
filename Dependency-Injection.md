@@ -78,7 +78,140 @@ these providers often had to create their own custom solution to hook the capabi
 When refactoring for .Net Core, Microsoft added in Interfaces for 3rd parties to create their own frameworks that will hook in seamlessly to applications.
 Microsoft also created a basic implementation that will suffice in most circumstances.
 
+## Service Collection
 
+Microsoft's implementation of Dependency Injection is accomplished through what they call Services.
+When setting up your application container, you can register Concrete Implementation Types that will be provided in place of Service Types.
+These types are registered in an instance of an `IServiceCollection` which is used to build an `IServiceProvider` that will be used by the framework to inject needed dependencies.
+
+Abbreviated Application Start Up:
+
+```csharp
+
+using System.Threading.Tasks;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+
+namespace DependencyInjection.Example
+{
+    class Program
+    {
+        static Task Main(string[] args) =>
+            CreateHostBuilder(args).Build().RunAsync();
+
+        static IHostBuilder CreateHostBuilder(string[] args) =>
+            Host.CreateDefaultBuilder(args)
+                .ConfigureServices((_, services) =>
+                    services.AddHostedService<Worker>()
+                            .AddScoped<IMessageWriter, MessageWriter>()); // Registers MessageWriter should be provided for needed Instances of IMessageWriter
+    }
+}
+
+```
+
+The previous example is using a lot of Lambda Expressions to abbreviate the code.  Here is a longer version that you will be more likely to see.
+
+Program Main method to start:
+
+```csharp
+
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        CreateHostBuilder(args).Build().Run();
+    }
+
+    public static IHostBuilder CreateHostBuilder(string[] args) =>
+        Host.CreateDefaultBuilder(args)
+            .ConfigureWebHostDefaults(webBuilder =>
+            {
+                webBuilder.UseStartup<Startup>(); // Calls the special Startup class to handle Application and Services Setup
+            });
+}
+
+public class Startup
+{
+    public Startup(IConfiguration configuration)
+    {
+        Configuration = configuration;
+    }
+
+    public IConfiguration Configuration { get; }
+
+    public void ConfigureServices(IServiceCollection services)
+    {
+        // Register Classes to be injected when needed
+        services.AddScoped<IMessageWriter, MessageWriter>();
+        services.AddRazorPages();
+    }
+
+    public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+    {
+        if (env.IsDevelopment())
+        {
+            app.UseDeveloperExceptionPage();
+        }
+        else
+        {
+            app.UseExceptionHandler("/Error");
+            app.UseHsts();
+        }
+
+        app.UseHttpsRedirection();
+        app.UseStaticFiles();
+
+        app.UseRouting();
+
+        app.UseAuthorization();
+
+        app.UseEndpoints(endpoints =>
+        {
+            endpoints.MapRazorPages();
+        });
+    }
+}
+
+```
+
+## Service LifeTimes
+
+When registering a services you must specify a lifetime for how long the instantiated object will persist.
+The options are:
+
+ - Singleton
+ - Scoped
+ - Transient
+
+### Singleton
+
+Objects that are registered as a Singleton are instantiated when the ServiceCollection is built and retained until the application is shutdown.
+There will ever only be a single instance of the class.
+Every time a singleton is injected they will all be given the same reference.
+
+```csharp
+services.AddSingleton<Interface, Class>();
+```
+
+### Scoped
+
+Objects that are registered as a Scoped are instantiated the first time they are needed within a Scope and persist until the scope is complete.
+Generally a Scope is a single HttpRequest, so if the same service is requested twice within a request they will be given the same reference.
+Two simultaneous requests will have independent instances of the same object.
+
+```csharp
+services.AddScoped<Interface, Class>();
+```
+
+### Transient
+
+Objects that are registered as a Transient are instantiated every time they are requested.
+
+```csharp
+services.AddTransient<Interface, Class>();
+```
+
+## Injection Points
 
 ## See Also
 

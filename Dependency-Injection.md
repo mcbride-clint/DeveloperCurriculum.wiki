@@ -225,6 +225,84 @@ The injection occurs at different points in the process depending on the Type of
 Dependency Injection works from the top down so when it creates the dependencies for the items in the Page or Controller, it must also create all the dependencies for those items and the dependencies for those dependencies and so on.
 If all the needed dependencies are not in the ServicesCollection, then a runtime exception will be thrown.
 
+## Example
+
+Psuedo UserService Code from above.
+All dependent object instantiations have been moved to the Constructors so they can be fulfilled by the Dependency Injection container.
+
+```csharp
+
+
+public class UserService {
+  private IUserRepository _userRepo;
+  public UserService (IUserRepository repo){ // Inject Instance of UserRepository that implements IUserRepository
+    _userRepo = repo; // Store the instance in a private variable for later use
+  }
+  public void SaveUsers(IEnumerable<User> users {
+    _userRepo.SaveUsers(users);
+  }
+}
+
+public interface IUserRepository {
+  void SaveUsers(<IEnumerableUsers> users);
+}
+
+public class UserRepository : IUserRepository {
+  private IDataBaseConnection _dbConn;
+  public UserRepository(IDataBaseConnection dbConn) { // The dependency on a DatabaseConnection can also be extracted out
+    _dbConn = dbConn;
+  }
+  public void SaveUsers(IEnumerable<User> users {
+    // Psuedo Database code
+    _dbConn.InsertAll(users);
+  }
+}
+
+```
+
+Example of the Startup that will support these classes.
+
+```csharp
+
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        CreateHostBuilder(args).Build().Run();
+    }
+
+    public static IHostBuilder CreateHostBuilder(string[] args) =>
+        Host.CreateDefaultBuilder(args)
+            .ConfigureWebHostDefaults(webBuilder =>
+            {
+                webBuilder.UseStartup<Startup>(); // Calls the special Startup class to handle Application and Services Setup
+            });
+}
+
+public class Startup
+{
+    public Startup(IConfiguration configuration)
+    {
+        Configuration = configuration;
+    }
+
+    public IConfiguration Configuration { get; }
+
+    public void ConfigureServices(IServiceCollection services)
+    {
+        // Register Classes to be injected when needed
+        services.AddScoped<IUserService, UserService>();
+        services.AddScoped<IUserRepository, UserRepository>();
+        services.AddTransient<IDataBaseConnection>(_ => new DataBaseConnection(DBHelper.GetConnectionString()));
+
+        services.AddRazorPages();
+    }
+
+ ...
+}
+
+```
+
 ## See Also
 
 * Microsoft Docs - Dependency Injection - https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-5.0

@@ -72,7 +72,7 @@ Log messages from particular namespaces and classes can be limited to a log leve
 
 ## Logging Frameworks
 
-Popular 3rd Party Logging Libraries include log4Net and Serilog.
+Popular 3rd Party Logging Libraries include [log4Net](log4Net) and [Serilog](Serilog).
 Both offer additional customization and features on top of the default providers.
 
 

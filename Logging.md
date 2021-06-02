@@ -69,7 +69,15 @@ Log messages from particular namespaces and classes can be limited to a log leve
 }
 
 ```
+
+## Logging Frameworks
+
+Popular 3rd Party Logging Libraries include log4Net and Serilog.
+Both offer additional customization and features on top of the default providers.
+
+
 ## See Also
 
 * Microsoft Docs - Logging in .Net - https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-5.0
+* Microsoft Docs - Logging Without a Host - https://docs.microsoft.com/en-us/dotnet/core/extensions/logging?tabs=command-line#non-host-console-app
 * Pluralsight - .Net Logging with Serilog - https://app.pluralsight.com/library/courses/dotnet-logging-using-serilog-opinionated-approach/table-of-contents

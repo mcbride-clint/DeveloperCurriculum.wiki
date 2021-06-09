@@ -1,4 +1,4 @@
-Serilog is a modern 3rd party logging framework that has many of the features of elder frameworks as well as support for structured data loggind that can make logs easier to search and index.
+Serilog is a modern 3rd party logging framework that has many of the features of older frameworks as well as support for structured data logging that can make logs easier to search and index.
 
 
 

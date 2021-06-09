@@ -1,6 +1,6 @@
-Welcome to the DeveloperCurriculum wiki!
-
-
+Welcome to the Developer Curriculum wiki!
+The pages created here are meant to provide a high level overview of programming concepts that can help create powerful applications.
+On each page there are links to additional resources that can be used to get a better grasp of the concepts on that page.
 
 # .Net Programming
 

@@ -7,6 +7,7 @@ On each page there are links to additional resources that can be used to get a b
 - [.Net Framework vs .Net Core vs .Net Standard](.Net-Framework-vs-.Net-Core-vs-.Net-Standard)
 - [Classes](Classes)
 - [Access Modifiers](Access-Modifiers)
+- [Enums](Enums)
 - [Exceptions](Exceptions)
 - [Generics](Generics)
 - [Interfaces](Interfaces)

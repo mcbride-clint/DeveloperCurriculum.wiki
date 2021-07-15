@@ -134,6 +134,9 @@ public class InMemoryUserRepository : IUserRepository { ... }
 
 ```
 
+## Repo Programming Examples:
+* [2-C#-Basics](../tree/main/src/2-C%23-Basics/StandardLibrary/ICalculateSalesTax.cs)
+
 ## See Also
 
 * Microsoft Docs - Interfaces - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/

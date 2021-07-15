@@ -147,7 +147,7 @@ public DateTime StoredDate {
 
 ## Repo Programming Examples:
 * [1-Framework-Core-Standard](../tree/main/src/1-Framework-Core-Standard) - `PaSalesTaxCalculator`
-* [2-C#-Basics](../tree/main/src/2-C#-Basics)
+* [2-C#-Basics](../tree/main/src/2-C%23-Basics)
 
 ## See Also
 * .Net Common Type System - https://docs.microsoft.com/en-us/dotnet/standard/base-types/common-type-system

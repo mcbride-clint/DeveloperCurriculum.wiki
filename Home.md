@@ -58,3 +58,16 @@ Collection of Libraries that Microsoft released to add cross functionality betwe
 
 - [Powershell](Powershell)
 - [Markdown](Markdown)
+
+
+
+
+# Future Ideas
+
+- Identities/Claims
+- Entity Framework
+- Pull Request Templates
+- .EditorConfig
+- Git
+- HTTP Codes
+- CSS Basics

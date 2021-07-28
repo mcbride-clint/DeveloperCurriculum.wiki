@@ -1,0 +1,1 @@
+https://github.com/dotnet/templating/wiki/Available-Symbols-Generators

@@ -12,7 +12,7 @@ Using a `if` statement and guiding the flow will always be much more performant.
 
 function bool ValidateStateZipCode(int zipCode, string state){
   if (zipCode == 0){
-    throw new ArgumentOutOfRangeExeption(nameof(zipCode), zipCode, "No ZipCode Value Provided");
+    throw new ArgumentOutOfRangeException(nameof(zipCode), zipCode, "No ZipCode Value Provided");
   }
 
   if (zipCode.length > 5){
@@ -33,7 +33,24 @@ The calling code can then wrap that function in a `try`/`catch` block to ensure 
 
 ```csharp
 
+...
 
+bool hasValidZipCode;
+
+try
+{
+  hasValidZipCode = ValidateStateZipCode(userProvidedZipCode, userProvidedState)
+}
+catch (ArgumentOutOfRangeException e)
+{
+  return "Please correct information: " + e.Message; // Catching the different possible Exception allows you to customize your recovery behavior.
+}
+catch (ArgumentNullException e)
+{
+  return "Missing information: " + e.Message;
+}
+
+...
 
 ```
 

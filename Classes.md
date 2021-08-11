@@ -152,4 +152,5 @@ public DateTime StoredDate {
 ## See Also
 * .Net Common Type System - https://docs.microsoft.com/en-us/dotnet/standard/base-types/common-type-system
 * Classes C# Programming Guide - https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/classes
+* Pluralsight - Introduction to the C# Type System - https://app.pluralsight.com/library/courses/introduction-c-sharp-type-system/table-of-contents
 * Pluralsight - C# Fundamentals: Working with Classes and Objects - https://app.pluralsight.com/course-player?clipId=1acccfd3-3a64-4719-9bbb-8dc3a43b1c64

@@ -60,3 +60,5 @@ catch (ArgumentNullException e)
 ## See Also
 
 * Microsoft Docs - Exceptions Overview - https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/
+* Pluralsight - Defensive Coding in C# - https://app.pluralsight.com/library/courses/csharp-defensive-coding/table-of-contents
+* Pluralsight - Exception Handling in C# - https://app.pluralsight.com/library/courses/exception-handling-c-sharp/table-of-contents

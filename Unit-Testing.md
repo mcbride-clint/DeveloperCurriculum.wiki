@@ -61,7 +61,10 @@ If the test requires multiple calls to several methods then that could be a stro
 
 ### Assert
 
-
+Finally you verify that the output of the method you tested matches what you expect given the inputs you provided.
+This can be accomplished via a set of methods that from the `Assert` static class. 
+Most of these methods have an expected and an actual parameter input that it will test and 
+You can have any number of assertion statements and if any one of them fail then the test fails.
 
 ### Examples
 
@@ -95,9 +98,17 @@ public void Test_ValidatePrice_Given_Zero_Expect_ArgumentOutOfRangeException()
 
 ```
 
-# Advanced
+# Executing Tests
 
+## Visual Studio
 
+When using Visual Studio, there is a Test Explorer tool window that will automatically catalog and track all tests that are present in the solution.
+Using this window you can see a list of all tests and the most recent result.
+
+## Command Line
+
+From a command line within the root solution directory, you can call `dotnet test` and it will automatically locate, run, and report back the results of all tests in the solution.
+This can be useful when creating an automatic Continuous Integration and Continuous Deployment Pipeline and want all tests to execute before and code is deployed.
 
 ## See Also
  

@@ -98,7 +98,7 @@ Console.WriteLine(itemStatus.Code); // Prints "S"
 Console.WriteLine(itemStatus.Recieved); // Prints "Shipped"
 ...
 
-// A function can noe be typed to only accept statuses
+// A function's parameters can now be typed to only accept statuses
 public void ShowStatus(Status status)
 {
   ...
@@ -107,6 +107,8 @@ public void ShowStatus(Status status)
 ```
 
 Using classes has the additional advantage of allowing you to add additional properties to each object later if needed.
+The disadvantage of this technique is that it can be more difficult to directly insert and retrieve this data from a database. 
+Additional mapping would be required to transfer this data out of the data layer of your application.
 
 ## Repo Programming Examples:
 * [2-C#-Basics](../tree/main/src/2-C%23-Basics/StandardLibrary/PaCounty.cs) `PaCounty`

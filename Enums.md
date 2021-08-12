@@ -52,6 +52,61 @@ public enum Status
 
 ```
 
+This is not supported in C#, but due to the customizable nature of C# a similar effect can be achieved using static classes and static constants.
+
+```csharp
+
+public static class Status
+{
+  public static string AwaitingShipment = "A";
+  public static string Shipped = "S";
+  public static string Received  = "R";
+}
+
+...
+// Then this can be used
+var itemStatus = Status.Shipped; // actually Stores an "S"
+...
+
+```
+The down side of this method is strongly typed parameters. 
+A parameter looking to accept a `Status` has to accept a `string`.
+
+This could even be further using classes and static instances of that class.
+
+```csharp
+
+public static class Status
+{
+  public string Code { get; }
+  public string Description { get; }
+
+  public Status (string code, string description){
+    Code = code;
+    Description = description;
+  }
+
+  public static Status AwaitingShipment = new Status("A", "AwaitingShipment");
+  public static Status Shipped = new Status("S", "Shipped ");
+  public static Status Received = new Status("R", "Received  ");
+}
+
+...
+// Then this can be used
+var itemStatus = Status.Shipped; // actually a reference to the static Shipped class
+Console.WriteLine(itemStatus.Code); // Prints "S"
+Console.WriteLine(itemStatus.Recieved); // Prints "Shipped"
+...
+
+// A function can noe be typed to only accept statuses
+public void ShowStatus(Status status)
+{
+  ...
+}
+
+```
+
+Using classes has the additional advantage of allowing you to add additional properties to each object later if needed.
 
 ## Repo Programming Examples:
 * [2-C#-Basics](../tree/main/src/2-C%23-Basics/StandardLibrary/PaCounty.cs) `PaCounty`

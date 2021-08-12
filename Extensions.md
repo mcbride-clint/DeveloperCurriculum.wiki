@@ -30,7 +30,7 @@ using Examples.StringExtensions;
 if ("Hello World".HasValue()) { ... }
 
 // String Variable
-var thingy = "Hello World";
+string thingy = "Hello World";
 if (thingy.HasValue()) { ... }
 
 // String Property
@@ -42,7 +42,7 @@ Since the methods are just special static methods, they can still be used as nor
 
 ```csharp
 
-var thingy = "Hello World";
+string thingy = "Hello World";
 
 // No Using Statement
 Examples.StringExtensions.HasValue(thingy);

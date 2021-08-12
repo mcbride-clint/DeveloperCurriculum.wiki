@@ -46,13 +46,21 @@ Arrange, Act, Assert.
 
 ### Arrange
 
+First you should try to setup the scenario that is in test.
+Here you should declare any variables that you need to prepare your test.
+Some tests can be as simple as creating an input and expected output variables while other situations could call for a more complex setup such as user roles and objects being passed in.
 
+If you are experiencing difficulty in setting up a scenario to test, then that could be a strong hint that the method that you want to test could be doing too much and could be refactored to limit the extent of your tests.
 
 ### Act
 
+Next you should call the method that you are actually testing.
+This should be just a single line of code to execute the target method given the inputs that you already set up and receive the output.
 
+If the test requires multiple calls to several methods then that could be a strong hint that your test is too large in scope and you are actually testing several connected methods.
 
 ### Assert
+
 
 
 ### Examples

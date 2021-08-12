@@ -33,10 +33,59 @@ public class TestGroup {
 }
 
 ```
+### Naming
 
-## Asserting Test Results
+When naming a test method is is good practice to summarize what method you are testing, the inputs or situation you are testing, and the expected outcome .
+For example, if you are testing a `ValidatePrice(decimal price)` function to test what it does when provided with a price that is zero, then you could name the function `Test_ValidatePrice_Given_Zero_Expect_ArgumentOutOfRangeException`. 
+You can always leave comments to further clarify the intent of the test but providing some context in the method name will help to differentiate it from similarly named functions to avoid a `ValidatePriceTest1`, `ValidatePriceTest2`, `ValidatePriceTest3`, etc. situation.
+
+## Designing Test Method Contents
+
+When designing a unit test it can be useful, for consistency, to follow the AAA pattern.
+Arrange, Act, Assert.
+
+### Arrange
 
 
+
+### Act
+
+
+
+### Assert
+
+
+### Examples
+
+```csharp
+
+[TestMethod]
+public void Test_ValidatePrice_Given_Valid_Price_Expect_True()
+{
+  // Arrange 
+  decimal testPrice = 12.11;
+  bool expected = true;
+
+  // Act 
+  bool actual = ValidatePrice(testPrice);
+
+  // Assert
+  Assert.AreEqual(expected, actual);
+}
+
+[TestMethod]
+public void Test_ValidatePrice_Given_Zero_Expect_ArgumentOutOfRangeException()
+{
+  // Arrange 
+  decimal testPrice = 0;
+
+  // Act / Assert (In this case the Act and Assert are done on the same line)
+  // Ensures the ValidatePrice function will throw the ArgumentOutOfRangeException as expected.
+  // Any other exceptions or results will cause the test to fail.
+  Assert.ThrowsException<ArgumentOutOfRangeException>(() => ValidatePrice(testPrice));
+}
+
+```
 
 # Advanced
 

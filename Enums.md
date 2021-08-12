@@ -35,6 +35,9 @@ var employee = new Employee(PositionLevel.Senior);
 
 ```
 
+Enums can usually be easily inserted and retrieved from a database.
+The value stored will be the underlying integer value so using an explicitly set underlying value will help to maintain consistency.
+
 # Non-Integer Enums
 
 Once a developer begins using enums, it can quickly become apparent that they need some additional functionality such as a code for an enum so they can have a description/code pair.

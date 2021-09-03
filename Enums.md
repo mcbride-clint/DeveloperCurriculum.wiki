@@ -98,7 +98,7 @@ public static class Status
 // Then this can be used
 var itemStatus = Status.Shipped; // actually a reference to the static Shipped class
 Console.WriteLine(itemStatus.Code); // Prints "S"
-Console.WriteLine(itemStatus.Recieved); // Prints "Shipped"
+Console.WriteLine(itemStatus.Description ); // Prints "Shipped"
 ...
 
 // A function's parameters can now be typed to only accept statuses

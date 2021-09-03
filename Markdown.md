@@ -18,11 +18,57 @@ There are 6 levels of headings. Each level is denoted with increasing numbers of
 ##### Header 5 `##### Header 5`
 ###### Header 6 `###### Header 6`
 
-**Bold Text** `**Bold Text**`
-__Italics Text__ `__Italics Text__`
+## Lists
 
-`![Image Url](Image Url)`
-`[Link Url](Link Url)`
+Ordered Lists are made by just putting a number, period, and space at the beginning of the line.
+1. First
+2. Second
+3. Third
+
+Unordered Lists
+
+Unordered Lists are made by putting either a * or - or + at the beginning of the line.
+Two spaces before an item can nest items in the list.
+
+* Item
+- Item
+  * Sub Item
++ Item
+
+## Blocks
+
+Block Quotes can be created with a > at the beginning of the line.
+> "You miss 100% of the shots you don’t take."  
+>                          – Wayne Gretzky  
+>                             – Michael Scott 
+
+Code Blocks can be created with 3 "`" tick marks. 
+You can also provide the language that the code is and some formatters will colorize the code to the best of their ability. 
+(csharp, html, javascript)
+```csharp
+string x = "Hello World";
+```
+
+## Checkboxes 
+
+- [ ] Unchecked Box  `- [ ] Unchecked Box `
+- [X] Checked Box  `- [X] Checked Box `
+
+## Font Styling
+
+  **Bold Text** `**Bold Text**`
+
+  __Italics Text__ `__Italics Text__`
+
+  ~~StrikeThrough~~ `~~StrikeThrough~~`
+
+## Hyperlinks
+
+  `![Image Url](Image Url)`
+
+  `[Link Url](Link Url)`
+
+
 
 Other examples are harder to denote within a markdown file.
 Look below at the Markdown Cheatsheet for many more examples.

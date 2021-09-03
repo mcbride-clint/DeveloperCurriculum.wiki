@@ -11,7 +11,7 @@ On each page there are links to additional resources that can be used to get a b
 - [Exceptions](Exceptions)
 - [Generics](Generics)
 - [Interfaces](Interfaces)
-- [Extension Methods](Extensions Methods)
+- [Extension Methods](Extensions-Methods)
 - [Collections](Collections)
   - [LINQ](LINQ)
 - [Lambda Syntax](Lambda-Syntax)
@@ -37,8 +37,8 @@ Collection of Libraries that Microsoft released to add cross functionality betwe
 
 # Visual Studio
 
-- [Templates](Visual Studio Templates)
-- [Extensions](Visual Studio Extensions)
+- [Templates](Visual-Studio-Templates)
+- [Extensions](Visual-Studio-Extensions)
 - [Tips and Tricks](Tips-and-Tricks)
 
 # DevOps
